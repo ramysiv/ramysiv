@@ -11,7 +11,7 @@ QA engineer with 5+ years in Software and Game QA — including Fanatee and Buga
 | :--- | :--- | :---: |
 | **[qa-automation-portfolio](https://github.com/ramysiv/qa-automation-portfolio)** | Playwright + TypeScript Page Object Model; API tests with Zod contracts; SQL/DB validation via `node:sqlite`; BDD/Gherkin with `playwright-bdd`; k6 load testing; Docker; GitHub Actions — **91 automated tests** | [![CI](https://github.com/ramysiv/qa-automation-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ramysiv/qa-automation-portfolio/actions/workflows/ci.yml) |
 | **[mobile-qa-automation](https://github.com/ramysiv/mobile-qa-automation)** | Maestro YAML flows; Appium 2 + WebdriverIO + TypeScript POM for Android and iOS; ADB/Firebase debugging helpers; offline-validated GitHub Actions CI — **71 validation tests** | [![CI](https://github.com/ramysiv/mobile-qa-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/ramysiv/mobile-qa-automation/actions/workflows/ci.yml) |
-| **[demoqa-automation-cypress](https://github.com/ramysiv/demoqa-automation-cypress)** | Cypress end-to-end web automation suite with Page Object Model, fixtures, custom commands, and Mochawesome reporting | — |
+| **[demoqa-automation-cypress](https://github.com/ramysiv/demoqa-automation-cypress)** | Cypress + TypeScript (strict) E2E & REST API test suite; **25 Page Objects**; typed custom commands; Book Store API tests; GitHub Actions CI — **131 automated tests across 27 specs** | [![CI](https://github.com/ramysiv/demoqa-automation-cypress/actions/workflows/ci.yml/badge.svg)](https://github.com/ramysiv/demoqa-automation-cypress/actions/workflows/ci.yml) |
 
 ## Core Technical Stack
 
